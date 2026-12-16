@@ -132,7 +132,8 @@ func (rt *instance) Xmemory() libgit2.Memory { return &rt.mem }
 // module returns a *FaultError and releases the instance.
 func newInstance(fsys wasi.FS, verify bool) (_ *instance, err error) {
 	linkLicenses()
-	rt := &instance{mem: newMemory(libgit2.MinPages << 16)}
+	minPages, _ := libgit2.MemoryLimits()
+	rt := &instance{mem: newMemory(int(minPages) << 16)}
 	rt.host = wasi.New(&rt.mem, fsys, mount)
 	liveInstances.Add(1)
 	defer func() {
