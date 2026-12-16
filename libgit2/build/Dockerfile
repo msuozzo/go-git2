@@ -18,7 +18,7 @@
 # ---------- wasm2go, built with the Go toolchain that go.mod pins ----------
 FROM --platform=linux/amd64 golang:1.27.1-alpine AS go
 
-ARG WASM2GO_VERSION=v0.4.17
+ARG WASM2GO_VERSION=v0.4.26-0.20261216122819-1f7d088a0e92
 RUN CGO_ENABLED=0 go install -trimpath -ldflags='-s -w' \
 	"github.com/ncruces/wasm2go@${WASM2GO_VERSION}"
 
