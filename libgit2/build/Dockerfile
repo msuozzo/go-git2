@@ -1,4 +1,3 @@
-# syntax=docker/dockerfile:1.7
 # Copyright (C) 2026 Matthew Suozzo. Distributed under libgit2's terms,
 # the GNU GPL v2 with a Linking Exception. See the module's LICENSE.
 #
