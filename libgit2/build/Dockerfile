@@ -56,8 +56,8 @@ RUN curl -fsSL -o /tmp/binaryen.tgz "https://github.com/WebAssembly/binaryen/rel
 # time. The cache is per pack, so a repository with several large packs can
 # use up to this much for each. Drop the change once libgit2 matches the
 # limit or makes it configurable. The build fails if the definition moves.
-ARG LIBGIT2_VERSION=1.9.7
-ARG LIBGIT2_SHA256=1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7
+ARG LIBGIT2_VERSION=1.9.8
+ARG LIBGIT2_SHA256=392a850a06ae1810364c0bbdf0c7c25c969a0b9191455a44c256b8c65d4fa4ff
 RUN curl -fsSL -o /tmp/libgit2.tgz "https://github.com/libgit2/libgit2/archive/refs/tags/v${LIBGIT2_VERSION}.tar.gz"; \
 	echo "${LIBGIT2_SHA256}  /tmp/libgit2.tgz" | sha256sum -c -; \
 	mkdir -p /build/src; \
@@ -105,7 +105,7 @@ COPY --from=go /go/bin/wasm2go /usr/local/bin/wasm2go
 # collation.
 ENV LC_ALL=C
 
-ARG LIBGIT2_VERSION=1.9.7
+ARG LIBGIT2_VERSION=1.9.8
 ENV LIBGIT2_VERSION=${LIBGIT2_VERSION}
 
 COPY --chmod=0755 <<'EOF' /usr/local/bin/regen
