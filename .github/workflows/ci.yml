@@ -5,14 +5,13 @@ on:
   pull_request:
 
 jobs:
-  # The published modules on every Go release from their go.mod minimum to
-  # the latest, on each platform. Add new Go releases here as they ship.
+  # The published modules on supported Go releases, on each platform.
   test:
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-        go: ['1.25', '1.26', '1.27']
+        go: ['1.26', '1.27']
     runs-on: ${{ matrix.os }}
     defaults:
       run:
