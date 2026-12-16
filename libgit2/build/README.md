@@ -1,7 +1,7 @@
 # Building the libgit2 module
 
 `go generate ./...` in the module root runs `regen.sh`, which produces the
-module's `libgit2.go`, `libgit2.dat` and `meta.go`, along with the licenses
+module's `libgit2.go` and `libgit2.dat`, along with the licenses
 of the code in them, `LICENSE` and `LICENSE.wasi-libc`. It needs Docker.
 `regen.sh` builds the image defined by `Dockerfile` when it is missing and
 runs it with the module mounted. The build works in four steps:
