@@ -4,7 +4,7 @@
 // It is the low-level half of github.com/msuozzo/go-git2, which provides
 // the git API and the host side of the module: its WASI preview1 imports
 // and its linear memory. build/regen.sh produces libgit2.go, libgit2.dat,
-// meta.go, LICENSE and LICENSE.wasi-libc. See build/README.md.
+// LICENSE and LICENSE.wasi-libc. See build/README.md.
 //
 // This module, including g2.c, is distributed under libgit2's license, the
 // GNU GPL v2 with a linking exception (see LICENSE). The module also

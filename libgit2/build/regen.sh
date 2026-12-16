@@ -5,7 +5,7 @@
 # Regenerates the libgit2 module in a container. It builds the builder
 # image from build/Dockerfile when the image is missing, then runs it with
 # the module mounted at /work, which rewrites libgit2.go, libgit2.dat,
-# meta.go, LICENSE and LICENSE.wasi-libc.
+# LICENSE and LICENSE.wasi-libc.
 #
 # Usage:
 #   build/regen.sh               # build the image if needed, regenerate
