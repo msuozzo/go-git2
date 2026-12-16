@@ -7,7 +7,7 @@ of the code in them, `LICENSE` and `LICENSE.wasi-libc`. It needs Docker.
 runs it with the module mounted. The build works in four steps:
 
 1. The image holds the pinned inputs: wasi-sdk 34, binaryen 133, wasm2go,
-   libgit2 1.9.7 and the license notices of libgit2 and of the wasi-libc in
+   libgit2 1.9.8 and the license notices of libgit2 and of the wasi-libc in
    wasi-sdk. The downloads and the license notices are checked against
    their SHA-256 sums. One change is applied to libgit2: its delta base
    cache holds git's 96MiB instead of 16MiB. The image build fails if
